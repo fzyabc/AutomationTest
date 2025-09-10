@@ -1,0 +1,11 @@
+databases:
+  username: test
+  pwd: 123456
+
+{
+  "database":
+    {
+      username: "test"
+      pwd: "123456"
+    }
+}
